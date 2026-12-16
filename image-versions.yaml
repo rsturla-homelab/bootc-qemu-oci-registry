@@ -2,4 +2,4 @@ images:
   - name: centos-base-qemu-stream10
     image: ghcr.io/rsturla-homelab/bootc/qemu/centos-base
     tag: stream10
-    digest: sha256:7e5562ec7ecb451721f6913fd44c1b4613c5c2ed47f6022b07151555ee36e3c6
+    digest: sha256:96518f0b34eaa08a7e506e20281ea19680edd5123f72bcf3705a209de7f1cf26
